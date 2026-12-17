@@ -1,0 +1,22 @@
+{
+  "name": "nervana",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "preview": "node build.mjs && node serve.mjs",
+    "test:browser": "node test/browser.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/lora": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.65.1"
+  }
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nervana</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc76c' d='M16 0L27 16 16 32 5 16ZM16 6L10 16 16 26 22 16Z' fill-rule='evenodd'/%3E%3C/svg%3E">
+<style>/* CSS */</style>
+</head>
+<body>
+<main id="title">
+  <div id="fireflies"></div>
+  <section class="front">
+    <div class="brand">
+      <svg class="crest" viewBox="0 0 184 100" aria-hidden="true">
+        <defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffeaba"/><stop offset=".55" stop-color="#e9b964"/><stop offset="1" stop-color="#946334"/></linearGradient>
+        <g id="branch">
+          <path d="M88 81L74 66 48 56 30 40 23 21 37 40 54 50 49 38 33 22 30 7 38 20 48 29 47 13 53 32 65 52 76 59 67 39 66 27 71 37 80 52 81 65Z"/>
+          <path d="M46 48L25 44 10 30 25 39 36 40ZM64 56L53 60 32 55 49 63 67 61ZM75 74L59 67 69 76 83 82Z"/>
+        </g></defs>
+        <g fill="url(#metal)"><use href="#branch"/><use href="#branch" transform="translate(184) scale(-1 1)"/>
+        <path fill-rule="evenodd" d="M92 7L105 44 92 90 79 44ZM92 19L82 44 92 77 102 44Z"/>
+        <path d="M92 28L98 44 92 62 86 44ZM92 89L95 93 92 99 89 93Z"/></g>
+      </svg>
+      <h1>Nervana</h1>
+      <div class="filigree"><i></i><b></b><i></i></div>
+    </div>
+    <nav id="choices" aria-label="Trình đơn"></nav>
+  </section>
+  <div class="edition"><i></i> BẢN THỬ NGHIỆM <span></span> V0.3.0</div>
+  <div class="utilities"><button data-action="sound" aria-label="Âm thanh"></button><button data-action="fullscreen" aria-label="Toàn màn hình"></button></div>
+</main>
+<div id="play" hidden>
+  <div id="view"></div><div class="vignette"></div><div id="aura"></div>
+  <div id="labels"></div>
+  <section class="vitals">
+    <div class="seal"></div>
+    <div class="meters">
+      <div class="meter hp"><div></div><span></span></div>
+      <div class="meter st"><div></div><span></span></div><div id="xp-mini"><i></i></div>
+    </div>
+  </section>
+  <section id="boss" hidden><strong></strong><div class="meter"><div></div></div><small></small></section>
+  <div class="tools"><div id="wallet"></div><button data-action="profile" title="Nhân vật (C)"></button><button data-action="bag" title="Ba lô (B)"></button><button data-action="skills" title="Kỹ năng (K)"></button><button data-action="pause" title="Tạm dừng (Esc)"></button></div>
+  <section id="zone"><h3></h3><div id="info"></div></section>
+  <section id="tracker"><canvas id="radar" width="300" height="300"></canvas><div></div></section>
+  <div id="target" hidden></div>
+  <div id="cue" hidden></div>
+  <div id="evade" hidden></div>
+  <div id="link" hidden></div>
+  <section id="chain" hidden><div id="gems"></div><div class="timing"><i></i></div><small></small></section>
+  <div id="feedback" hidden></div>
+  <div id="freeze" hidden><span></span><div></div></div>
+  <div id="context" hidden></div><div id="toast" hidden></div>
+  <div id="potion"></div><div id="hotbar"></div><div id="levelup" hidden></div>
+  <div id="keys"></div>
+  <div id="fallen" hidden></div>
+</div>
+<div id="overlay" hidden><article id="panel"></article></div>
+<div id="error" role="status" hidden></div>
+<script>/* JS */</script>
+</body>
+</html>

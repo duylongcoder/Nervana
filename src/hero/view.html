@@ -1,0 +1,70 @@
+<!doctype html><html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nervana · Kiếm sĩ</title>
+<style>
+/* fonts */
+:root{color-scheme:dark;--sand:#f1ce91;--line:#ffffff21}
+*{box-sizing:border-box}
+body{margin:0;font:14px 'be-vietnam-pro',sans-serif;color:#f7efd9;overflow:hidden;background:radial-gradient(ellipse 57% 73% at 49% 46%,#44535a 0%,#283338 40%,#151c20 74%,#0c1115 100%)}
+body.warm{background:radial-gradient(ellipse 60% 73%,#584234,#201e1d 65%,#110f10)}
+body.bright{background:radial-gradient(ellipse 65% 87%,#a2a8a8,#545f67 60%,#28303a)}
+canvas{display:block;touch-action:none;cursor:grab;width:100vw;height:100vh}
+canvas:active{cursor:grabbing}
+header,footer,.deck,.brand,button,aside,.tools{display:flex;align-items:center}
+header,aside,footer,.hint,.tools{position:absolute}
+header{left:3vw;top:3.5vh;gap:1.4rem;pointer-events:none;text-shadow:0 2px 5px #0006}
+.brand{gap:.68rem;color:var(--sand);font:500 21px cinzel;letter-spacing:.18em}
+.brand svg{width:54px;height:36px}
+header>span{padding-left:1.4rem;border-left:1px solid #f0d49447;font-size:15px;letter-spacing:.03em}
+button{border:1px solid transparent;font:inherit;color:#d6dcd9;justify-content:center;gap:.55em;padding:0 15px;height:42px;background:transparent;cursor:pointer;border-radius:7px;white-space:nowrap}
+button:hover{background:#ffffff14;color:white}
+button[aria-pressed=true]{background:#493923;color:#ffdf9e;border-color:#c699548a}
+button svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tools{right:3vw;top:3.5vh;gap:9px}
+aside{right:3vw;top:47%;transform:translateY(-50%);flex-direction:column}
+aside button,.square{padding:0;width:42px}
+aside hr{height:1px;background:var(--line);border:0;width:56%;margin:4px 0}
+.tools button,.deck{background:#0d1317d9;box-shadow:0 5px 16px #0002;border:1px solid var(--line);backdrop-filter:blur(8px)}
+.deck{border-radius:11px;padding:4px;gap:1px}
+footer{bottom:3.5vh;left:50%;transform:translateX(-50%);gap:12px;justify-content:center}
+.hint{bottom:3.5vh;left:3vw;line-height:1.85;color:#c9d2d3;font-size:12px;pointer-events:none;text-shadow:0 1px 4px #0007}
+.tools button:hover{border-color:var(--sand)}
+#notice{position:absolute;top:40%;width:100%;text-align:center}
+@media(max-width:1160px){.hint{display:none}}
+@media(max-width:800px),(max-height:600px){
+  header{top:2vh}header>span,.brand svg{display:none}.brand{font-size:17px}
+  .tools{top:1.5vh}button{font-size:12px;padding:0 8px;height:36px}aside button,.square{width:35px}
+  footer{bottom:2vh;gap:5px}aside{right:1.5vw}
+}
+@media(max-width:580px){footer{flex-direction:column-reverse}footer button{font-size:11px;padding:0 6px}footer .deck{max-width:98vw;flex-wrap:wrap;justify-content:center}}
+</style></head><body>
+<canvas aria-label="Kiếm sĩ Nervana, mô hình 3D"></canvas>
+<header><div class="brand"><!-- crest -->Nervana</div><span>Kiếm sĩ</span></header>
+<div class="tools">
+<button id="light" title="Đổi ánh sáng"><i data-icon="light"></i><span>Trung tính</span></button>
+<button class="square" id="full" title="Toàn màn hình"><i data-icon="full"></i></button>
+</div>
+<aside class="deck">
+<button id="head" title="Cận mặt"><i data-icon="head"></i></button>
+<button id="chest" title="Cận giáp"><i data-icon="chest"></i></button>
+<hr>
+<button id="plus" title="Phóng to"><i data-icon="plus"></i></button>
+<button id="minus" title="Thu nhỏ"><i data-icon="minus"></i></button>
+<button id="reset" title="Về góc ban đầu"><i data-icon="reset"></i></button>
+</aside>
+<div class="hint">Kéo để xoay · Cuộn để phóng to<br>Giữ Shift và kéo để di chuyển</div>
+<footer>
+<div class="deck" id="poses">
+<button data-state="portrait" aria-pressed="true">Đứng yên</button>
+<button data-state="run">Chạy</button>
+<button data-state="attack">Đánh thường</button>
+<button data-state="parry">Parry</button>
+<button data-state="crescent">Chém cung</button>
+</div>
+<div class="deck">
+<button id="pause" class="square" title="Tạm dừng (Space)"><i data-icon="pause"></i></button>
+<button id="spin" class="square" title="Tự xoay 360°" aria-pressed="false"><i data-icon="spin"></i></button>
+</div></footer>
+<div id="notice">Đang dựng nhân vật…</div>
+<script>/* JS */</script>
+</body></html>
